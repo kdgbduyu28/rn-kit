@@ -1,0 +1,40 @@
+{
+  "name": "@kdgbduyu28/rn-kit",
+  "version": "0.1.0",
+  "description": "Small shared pieces for Expo / React Native web apps: light/dark theme proxy, English/Filipino i18n, peso formatting and haptics. TypeScript source, no build step.",
+  "license": "MIT",
+  "author": "Timothy Borja",
+  "repository": { "type": "git", "url": "git+https://github.com/kdgbduyu28/rn-kit.git" },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./format": "./src/format.ts",
+    "./i18n": "./src/i18n.ts",
+    "./theme": "./src/theme.ts",
+    "./haptics": "./src/haptics.ts",
+    "./package.json": "./package.json"
+  },
+  "files": ["src", "!src/**/*.test.ts", "README.md", "LICENSE"],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "expo-haptics": "*",
+    "react-native": "*"
+  },
+  "peerDependenciesMeta": {
+    "expo-haptics": { "optional": true },
+    "react-native": { "optional": true }
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.2",
+    "expo-haptics": "~57.0.3",
+    "react-native": "0.86.3",
+    "typescript": "~6.0.3",
+    "vitest": "^5.0.3"
+  }
+}
