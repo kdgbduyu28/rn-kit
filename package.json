@@ -1,7 +1,7 @@
 {
   "name": "@kdgbduyu28/rn-kit",
-  "version": "0.1.0",
-  "description": "Small shared pieces for Expo / React Native web apps: light/dark theme proxy, English/Filipino i18n, peso formatting and haptics. TypeScript source, no build step.",
+  "version": "0.2.0",
+  "description": "Small shared pieces for Expo / React Native web apps: light/dark theme proxy, English/Filipino i18n, peso formatting, haptics and accessibility helpers. TypeScript source, no build step.",
   "license": "MIT",
   "author": "Timothy Borja",
   "repository": { "type": "git", "url": "git+https://github.com/kdgbduyu28/rn-kit.git" },
