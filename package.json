@@ -15,6 +15,7 @@
     "./i18n": "./src/i18n.ts",
     "./theme": "./src/theme.ts",
     "./haptics": "./src/haptics.ts",
+    "./a11y": "./src/a11y.ts",
     "./package.json": "./package.json"
   },
   "files": ["src", "!src/**/*.test.ts", "README.md", "LICENSE"],
@@ -24,15 +25,18 @@
   },
   "peerDependencies": {
     "expo-haptics": "*",
+    "react": "*",
     "react-native": "*"
   },
   "peerDependenciesMeta": {
     "expo-haptics": { "optional": true },
+    "react": { "optional": true },
     "react-native": { "optional": true }
   },
   "devDependencies": {
     "@types/react": "~19.2.2",
     "expo-haptics": "~57.0.3",
+    "react": "^19.2.3",
     "react-native": "0.86.3",
     "typescript": "~6.0.3",
     "vitest": "^5.0.3"
